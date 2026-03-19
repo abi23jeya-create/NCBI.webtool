@@ -1,0 +1,63 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    margin: auto;
+}
+.container{
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-areas: 
+    "header header"
+    "nav main"
+    "footer footer";
+    gap: 10px;
+
+}
+header{
+    grid-area: header;
+    background-color: rgb(39, 130, 250);
+    color: white;
+    font-size: x-large;
+    padding: 30px;
+
+}
+nav{
+    grid-area: nav;
+    padding: 30px;
+    font-size:x-large;
+    padding: 30px;
+    background-color: rgb(146, 219, 255);
+}
+
+ul{
+    list-style-type: style type inherit;
+}
+main{
+    grid-area: main;
+    padding: 30px;
+}
+
+section{
+    font-size: larger;
+}
+label{
+ font-size: larger;
+}
+
+button {
+    background-color: #3395d6;
+    color: white;
+    border: none;
+    padding: 10px;
+    
+}
+
+button:hover {
+    background-color: #50a0d5;
+}
+
+footer{
+    grid-area: footer;
+    background-color: rgb(39, 130, 250);
+    padding: 30px;
+    color: white;
+}
